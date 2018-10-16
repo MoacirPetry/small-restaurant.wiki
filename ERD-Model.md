@@ -1,1 +1,1 @@
-![](https://trello-attachments.s3.amazonaws.com/5b9ed6666989748b5ef51f19/5bbb3eaa23fcac83383b143b/e3b4ea6b02a52e454c610fb0c05f985a/small-restaurant-ERD-Oct-10-2018.pdf)
+![](https://trello-attachments.s3.amazonaws.com/5b9ed6666989748b5ef51f19/5bbb3eaa23fcac83383b143b/e9ec50450b69ce8599d9530795984496/small-restaurant-ERD-Oct-15-2018.png)

@@ -1,0 +1,1 @@
+![](https://trello-attachments.s3.amazonaws.com/5b9ed6666989748b5ef51f19/5bbb3eaa23fcac83383b143b/e3b4ea6b02a52e454c610fb0c05f985a/small-restaurant-ERD-Oct-10-2018.pdf)

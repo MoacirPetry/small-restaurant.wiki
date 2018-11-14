@@ -11,7 +11,9 @@
 | Postgresql | 10.0 |
 | Ruby On Rails | 5.1.6 |
 | Bunlder | 1.16.4 |
-| Github | - |
+| Github | N/A |
 | Heroku | 7.18.3 |
-| Trello | - |
-| Toggl | - |
+| Trello | N/A |
+| Toggl | N/A |
+
+N/A = Not applicable
